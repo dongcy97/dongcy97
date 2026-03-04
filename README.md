@@ -10,13 +10,13 @@
 
 </p>
 
-<!-- <div align="center">
-    <a href="https://github.com/jstrieb/github-stats#gh-dark-mode-only">
-        <img src="[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dongcy97&show_icons=true&theme=vue-conf)](https://github.com/anuraghazra/github-readme-stats)" />
+<div align="center">
+      <a href="https://github.com/jstrieb/github-stats#gh-dark-mode-only">
+        <img src="https://github.com/dongcy97/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only" />
         <img src="https://github.com/dongcy97/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only" />
     </a>
     <a href="https://github.com/jstrieb/github-stats#gh-light-mode-only">
         <img src="https://github.com/dongcy97/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only#gh-light-mode-only" />
         <img src="https://github.com/dongcy97/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only#gh-light-mode-only" />
     </a>
-</div> -->
+</div>

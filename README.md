@@ -1,8 +1,8 @@
 <h1 align="center">hello，我是焚香酌酒 👋</h1>
 
 <p>
-    <a href="https://github.com/dongcy97">
-        <img src="https://img.shields.io/github/stars/dongcy97?affiliations=OWNER&color=%23ffe411&label=github%20stars&logo=github&logoColor=%23fffFF&style=flat" />
+    <a href="https://github.com/dcyber6">
+        <img src="https://img.shields.io/github/stars/dcyber6?affiliations=OWNER&color=%23ffe411&label=github%20stars&logo=github&logoColor=%23fffFF&style=flat" />
     </a>
     <a href="https://juejin.cn/user/3839962767168744">
         <img src="https://img.shields.io/badge/%E6%8E%98%E9%87%91-%E4%BC%98%E7%A7%80%E4%BD%9C%E8%80%85-%231e80ff" />
@@ -12,11 +12,11 @@
 
 <div align="center">
       <a href="https://github.com/jstrieb/github-stats#gh-dark-mode-only">
-        <img src="https://github.com/dongcy97/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only" />
-        <img src="https://github.com/dongcy97/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only" />
+        <img src="https://github.com/dcyber6/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only" />
+        <img src="https://github.com/dcyber6/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only" />
     </a>
     <a href="https://github.com/jstrieb/github-stats#gh-light-mode-only">
-        <img src="https://github.com/dongcy97/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only#gh-light-mode-only" />
-        <img src="https://github.com/dongcy97/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only#gh-light-mode-only" />
+        <img src="https://github.com/dcyber6/github-stats/blob/master/generated/overview.svg#gh-dark-mode-only#gh-light-mode-only" />
+        <img src="https://github.com/dcyber6/github-stats/blob/master/generated/languages.svg#gh-dark-mode-only#gh-light-mode-only" />
     </a>
 </div>
